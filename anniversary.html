@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 3 Months Anniversary</title>
+    <style>
+        /* Basic Styling for the Page */
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #fce4ec; /* Light Pink/Rose Background */
+            color: #4a148c; /* Deep Purple Text */
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Title Styling */
+        h1 {
+            font-size: 3em;
+            color: #d81b60; /* Vibrant Pink/Red for Title */
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Quote Styling */
+        .quote-box {
+            background-color: #ffccbc; /* Light Peach Background for Quote */
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px auto 40px auto;
+            max-width: 600px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            font-style: italic;
+            font-size: 1.4em;
+            line-height: 1.6;
+        }
+
+        /* Container for Images */
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px; /* Space between images */
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* Individual Image Styling */
+        .gallery-item {
+            width: 100%; /* Default to full width on small screens */
+            max-width: 450px; /* Max size for each image */
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            overflow: hidden; /* Ensures image respects border-radius */
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03); /* Slight zoom effect on hover */
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Responsive adjustments for larger screens */
+        @media (min-width: 768px) {
+            .gallery-item {
+                width: calc(50% - 20px); /* Two images per row, accounting for gap */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Happy 3 Months Anniversary</h1>
+
+    <div class="quote-box">
+        <p>I love you endlessly</p>
+        <p>To infinity and beyond</p>
+        <p>My gunsteling Soutie.</p>
+    </div>
+
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="1000406535.jpg" alt="A romantic moment while DJing">
+        </div>
+
+        <div class="gallery-item">
+            <img src="1000397001.jpg" alt="Smiling couple">
+        </div>
+
+        <div class="gallery-item">
+            <img src="1000406534.jpg" alt="Couple embracing in formal wear outside">
+        </div>
+
+        <div class="gallery-item">
+            <img src="906f9d81-4433-4cf2-93ef-1e3102ac0eb9-1_all_73106.jpg" alt="Man at a table making a rock-on sign">
+        </div>
+    </div>
+
+</body>
+</html>
